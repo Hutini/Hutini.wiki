@@ -1,1 +1,1 @@
-Prueba Hutini wiki.
+Hutini wiki.
