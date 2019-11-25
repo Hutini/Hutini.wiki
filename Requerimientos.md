@@ -2,7 +2,7 @@
 ## **REQUERIMIENTOS FUNCIONALES**
 *** _Registro de productos o materiales._**
 El sistema deberá permitir la creación de códigos. El sistema debe permitir búsqueda de materiales por códigos, descripción del material y otros. El sistema debe permitir editar el lugar donde se encuentran los materiales lugares. El sistema debe permitir editar el almacén  donde se encuentran los materiales.
-* _** _Registro de proveedores._**
+* _**Registro de proveedores.**_
 El sistema deberá permitir la adición, modificación. Considerando personas naturales, datos de identificación personal. También debe considerar personas jurídicas en cuyo caso debe registrarse la persona de contacto.
 * _**Ingreso de materiales.**_
 El sistema deberá permitir el registro de ingreso de materiales por el total o parcial según código de producto en catálogo. El sistema debe permitir editar datos de la lista de materiales de un ingreso.
