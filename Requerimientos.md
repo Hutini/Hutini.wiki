@@ -16,6 +16,6 @@ El sistema deberá de emitir alertas de stock mínimo.
 El sistema permitirá registrar control de inventario físico total o parcial, permitiendo comparar cantidad de materiales registrados en el sistema con cantidad de materiales verificados físicamente, anotando observaciones en caso de faltantes o sobrantes.
 *_Consultas y listados._
 Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas según vayan registrándose los ingresos y salidas del almacén.
-*_Reportes._
+_* **Reportes.**_
 Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo. Reporte Detallado de Ingresos por Compras, donde el usuario podrá generar reportes que visualiza de manera detallada los ingresos por cada una de las compras que se registraron en  almacenes o un determinado almacén. Reportes sobre Saldos en Almacén, donde el usuario podrá generar reportes que visualiza de manera resumida los saldos generados en cada bodega dentro en un lapso determinado de tiempo.n dado un lapso determinado de tiempo.
 ## **REQUERIMIENTOS NO FUNCIONALES**
