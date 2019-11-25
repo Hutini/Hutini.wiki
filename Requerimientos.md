@@ -19,5 +19,33 @@ Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de
 * _**Reportes.**_
 Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo. Reporte Detallado de Ingresos por Compras, donde el usuario podrá generar reportes que visualiza de manera detallada los ingresos por cada una de las compras que se registraron en  almacenes o un determinado almacén. Reportes sobre Saldos en Almacén, donde el usuario podrá generar reportes que visualiza de manera resumida los saldos generados en cada bodega dentro en un lapso determinado de tiempo.n dado un lapso determinado de tiempo.
 ## **REQUERIMIENTOS NO FUNCIONALES**
-### **Usabilidad.**
+### **Usabilidad**
 * _**Ingreso rápido de datos.**_
+* _**Facilidad de uso.**_
+* _**Modo de operación homogénea.**_
+* _**Acciones en caso de error.**_
+### **Interfaz de Usuario**
+### **Rendimiento**
+* _**Concurrencia de usuario.**_
+### **Soporte**
+* _**Navegador web soportados.**_
+* _**Sistemas operativos soportados.**_
+* _**Facilidad de configuración.**_
+### **Flexibilidad**
+* _**Configración del sistema.**_
+### **Seguridad**
+* _**Acceso al sistema.**_
+* _**Administración por roles.**_
+* _**Confidencialidad del sistema.**_
+### **Consideraciones de Diseño**
+* _**Autentifiación única de usuario.**_
+* _**Arquitectura.**_
+* _**Validación.**_
+* _**Integración con dispositivos móviles.**_
+* _**Servidores.**_
+* _**Lenguaje de programación.**_
+### **Documentación del Sistema**
+* _**Manual técnico de base de datos.**_
+* _**Manual de usuario.**_
+* _**Manual de administración.**_
+* _**Capacitación de usuarios.**_
