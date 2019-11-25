@@ -6,7 +6,7 @@ El sistema deberá permitir la creación de códigos. El sistema debe permitir b
 El sistema deberá permitir la adición, modificación. Considerando personas naturales, datos de identificación personal. También debe considerar personas jurídicas en cuyo caso debe registrarse la persona de contacto.
 * _**Ingreso de materiales.**_
 El sistema deberá permitir el registro de ingreso de materiales por el total o parcial según código de producto en catálogo. El sistema debe permitir editar datos de la lista de materiales de un ingreso.
-* _** Salida de materiales.**_
+* _**Salida de materiales.**_
 El sistema deberá de registrar la salida de materiales al funcionario solicitante. El sistema debe permitir editar datos de la lista de materiales de una salida. 
 * **_Recuento de almacén._**
 El sistema debe permitir registrar o programar la realización de un recuento físico de materiales o productos de un almacén, a un determinado usuario como supervisor para que realice tal tarea. El sistema permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas después de realizar un recuento en cada bodega.
