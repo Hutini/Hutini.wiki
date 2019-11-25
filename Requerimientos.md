@@ -10,7 +10,7 @@ El sistema deberá permitir el registro de ingreso de materiales por el total o 
 El sistema deberá de registrar la salida de materiales al funcionario solicitante. El sistema debe permitir editar datos de la lista de materiales de una salida. 
 * **_Recuento de almacén._**
 El sistema debe permitir registrar o programar la realización de un recuento físico de materiales o productos de un almacén, a un determinado usuario como supervisor para que realice tal tarea. El sistema permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas después de realizar un recuento en cada bodega.
-*_Alertas del sistema._
+* _**Alertas del sistema.**_
 El sistema deberá de emitir alertas de stock mínimo.
 * _**Control de materiales.**_
 El sistema permitirá registrar control de inventario físico total o parcial, permitiendo comparar cantidad de materiales registrados en el sistema con cantidad de materiales verificados físicamente, anotando observaciones en caso de faltantes o sobrantes.
