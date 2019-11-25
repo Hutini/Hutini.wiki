@@ -12,10 +12,10 @@ El sistema deberá de registrar la salida de materiales al funcionario solicitan
 El sistema debe permitir registrar o programar la realización de un recuento físico de materiales o productos de un almacén, a un determinado usuario como supervisor para que realice tal tarea. El sistema permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas después de realizar un recuento en cada bodega.
 *_Alertas del sistema._
 El sistema deberá de emitir alertas de stock mínimo.
-*_Control de materiales._
+* _**Control de materiales.**_
 El sistema permitirá registrar control de inventario físico total o parcial, permitiendo comparar cantidad de materiales registrados en el sistema con cantidad de materiales verificados físicamente, anotando observaciones en caso de faltantes o sobrantes.
-*_Consultas y listados._
+* _**Consultas y listados.**_
 Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas según vayan registrándose los ingresos y salidas del almacén.
-_* **Reportes.**_
+* _**Reportes.**_
 Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo. Reporte Detallado de Ingresos por Compras, donde el usuario podrá generar reportes que visualiza de manera detallada los ingresos por cada una de las compras que se registraron en  almacenes o un determinado almacén. Reportes sobre Saldos en Almacén, donde el usuario podrá generar reportes que visualiza de manera resumida los saldos generados en cada bodega dentro en un lapso determinado de tiempo.n dado un lapso determinado de tiempo.
 ## **REQUERIMIENTOS NO FUNCIONALES**
