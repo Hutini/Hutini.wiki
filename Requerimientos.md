@@ -17,7 +17,7 @@ El sistema permitirá registrar control de inventario físico total o parcial, p
 * _**Consultas y listados.**_
 Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas según vayan registrándose los ingresos y salidas del almacén.
 * _**Reportes.**_
-Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo. Reportes sobre Saldos en Almacén, donde el usuario podrá generar reportes que visualiza de manera resumida los saldos generados en cada bodega dentro en un lapso determinado de tiempo dado un lapso determinado de tiempo.
+Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo. Reportes sobre Saldos en Almacén, donde el usuario podrá generar reportes que visualiza de manera resumida los saldos generados en cada bodega dentro en un lapso determinado de tiempo.
 ## **REQUERIMIENTOS NO FUNCIONALES**
 ### **Usabilidad**
 * _**Ingreso rápido de datos.**_
