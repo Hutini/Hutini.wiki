@@ -13,9 +13,17 @@
 # Arquitectura de Software
 ## Introducción
 ## Arquitectura General
+### Diagrama
 ## Arquitectura de Front-End
+### Diagrama
+### Tecnologías
 ## Arquitectura de Back-End
-## Arquitectura 
+### Diagrama
+### Tecnologías 
 # Scrum
 ## Sprint 1
+### Tareas Completadas
+### Tareas Arrastradas
 ## Sprint 2
+### Tareas Completadas
+### Tareas Arrastradas
