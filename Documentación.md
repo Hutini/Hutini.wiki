@@ -23,6 +23,37 @@ El sistema permitirá registrar control de inventario físico total o parcial, p
 Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas según vayan registrándose los ingresos y salidas del almacén.
 * _**Reportes.**_
 Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo.
+### **Requerimientos No Funcionales**
+#### **Usabilidad**
+* _**Ingreso rápido de datos.**_
+* _**Facilidad de uso.**_
+* _**Modo de operación homogénea.**_
+* _**Acciones en caso de error.**_
+#### **Interfaz de Usuario**
+#### **Rendimiento**
+* _**Concurrencia de usuario.**_
+#### **Soporte**
+* _**Navegador web soportados.**_
+* _**Sistemas operativos soportados.**_
+* _**Facilidad de configuración.**_
+#### **Flexibilidad**
+* _**Configración del sistema.**_
+#### **Seguridad**
+* _**Acceso al sistema.**_
+* _**Administración por roles.**_
+* _**Confidencialidad del sistema.**_
+#### **Consideraciones de Diseño**
+* _**Autentifiación única de usuario.**_
+* _**Arquitectura.**_
+* _**Validación.**_
+* _**Integración con dispositivos móviles.**_
+* _**Servidores.**_
+* _**Lenguaje de programación.**_
+#### **Documentación del Sistema**
+* _**Manual técnico de base de datos.**_
+* _**Manual de usuario.**_
+* _**Manual de administración.**_
+* _**Capacitación de usuarios.**_
 ## Usuarios
 # Casos de Uso
 ## Introducción
