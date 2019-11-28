@@ -55,6 +55,15 @@ Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar rep
 * _**Manual de administración.**_
 * _**Capacitación de usuarios.**_
 ## Usuarios
+Los únicos usuarios que tendrán accesibilidad a este sistemas son los siguientes:
+
+USUARIO MAESTRO.- Puede tener control total del sistema de almacenes.
+
+USUARIO ADMINISTRADOR.- Tienes la opción de modificar actualizar los datos ingresados por los usuarios de almacenes, podrá validar los reportes y otra información generada.
+
+USUARIO ALMACENES.- Deberá realizar ingreso, salida movimiento préstamo de material y otros según lo indicado anteriormente.
+
+USUARIO CONTABILIDAD.- Podrá generar listas de los productos con detalles.
 # Casos de Uso
 ## Introducción
 El modelo de casos de uso describe la funcionalidad propuesta del nuevo sistema, es una unidad discreta de interacción entre un usuario (humano o máquina) y el sistema.
