@@ -4,4 +4,3 @@ Primer parrafo
 
 Segundo parrafo
 
-![Ref](https://github.com/Hutini/Hutini/issues/36)
