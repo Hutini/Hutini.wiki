@@ -23,8 +23,28 @@ Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de
 * _**Reportes.**_
 Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo.
 ## Requeriemientos No Funcionales
+* _**Usabilidad.**_
+Ingreso rápido de datos, facilidad de uso, modo de operación homogénea y acciones en caso de error.
+* _**Interfaz de usuario.**_
+* _**Rendimiento.**_
+Concurrencia de usuario.
+* _**Soporte.**_
+Navegador web soportados, sistemas operativos soportados y facilidad de configuración.
+* _**Flexibilidad.**_
+Configración del sistema.
+* _**Seguridad.**_
+Acceso al sistema, administración por roles y confidencialidad del sistema.
+* _**Consideraciones de diseño.**_
+Autentifiación única de usuario, arquitectura, validación, integración con dispositivos móviles, servidores y lenguaje de programación.
+* _**Documentación del sistema.**_
+Manual técnico de base de datos, manual de usuario, manual de administración y capacitación de usuarios.
 # Usuarios
-
-* _**Reportes.**_
-* _**Reportes.**_
-* _**Reportes.**_
+Los únicos usuarios que tendrán accesibilidad a este sistemas son los siguientes:
+* _**Usuario Maestro.**_
+Puede tener control total del sistema de almacenes.
+* _**Usuario Administrador.**_
+Tienes la opción de modificar actualizar los datos ingresados por los usuarios de almacenes, podrá validar los reportes y otra información generada.
+* _**Usuario Almacenes.**_
+Deberá realizar ingreso, salida movimiento préstamo de material y otros según lo indicado anteriormente.
+* _**Usuario Contabilidad.**_
+Podrá generar listas de los productos con detalles.
