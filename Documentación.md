@@ -4,6 +4,25 @@
 ## Objetivo del Proyecto
 > _Desarrollar un Sistema Informático para la gestión y el manejo de materiales y suministros en los almacenes para el GAD-ORU._
 ## Requerimientos Generales
+### **Requerimientos Funcionales**
+* _**Registro de productos o materiales.**_
+El sistema deberá permitir la creación de códigos y descripción del material. El sistema debe permitir editar el lugar donde se encuentran los materiales lugares. El sistema debe permitir editar el almacén  donde se encuentran los materiales.
+* _**Registro de proveedores.**_
+El sistema deberá permitir la adición, modificación. Considerando personas naturales, datos de identificación personal. También debe considerar personas jurídicas en cuyo caso debe registrarse la persona de contacto.
+* _**Ingreso de materiales.**_
+El sistema deberá permitir el registro de ingreso de materiales por el total o parcial según código de producto en catálogo. El sistema debe permitir editar datos de la lista de materiales de un ingreso.
+* _**Salida de materiales.**_
+El sistema deberá de registrar la salida de materiales al funcionario solicitante. El sistema debe permitir editar datos de la lista de materiales de una salida. 
+* **_Recuento de almacén._**
+El sistema debe permitir registrar o programar la realización de un recuento físico de materiales o productos de un almacén, a un determinado usuario como supervisor para que realice tal tarea. El sistema permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas después de realizar un recuento en cada bodega.
+* _**Alertas del sistema.**_
+El sistema deberá de emitir alertas de stock mínimo.
+* _**Control de materiales.**_
+El sistema permitirá registrar control de inventario físico total o parcial, permitiendo comparar cantidad de materiales registrados en el sistema con cantidad de materiales verificados físicamente, anotando observaciones en caso de faltantes o sobrantes.
+* _**Consultas y listados.**_
+Estado de Saldos, permitirá al usuario realizar una consulta sobre el estado de saldos de las diferentes bodegas según vayan registrándose los ingresos y salidas del almacén.
+* _**Reportes.**_
+Reporte de Registros de Ingresos de Compras, donde el usuario podrá generar reportes que visualiza de manera ordenada los registros de ingresos de materiales a un almacén  o todos los almacenes en un lapso determinado de tiempo.
 ## Usuarios
 # Casos de Uso
 ## Introducción
