@@ -1,3 +1,0 @@
-Primer parrafo
-
-Segundo parrafo
